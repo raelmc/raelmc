@@ -2,18 +2,18 @@
 I'm Raphael, but feel free to call me Rael. I'm developer based in Germany who focuses on creating fun projects. I enjoy experimenting with new technologies and learning about modern technology.
 
 ### Skills
-![Skills](https://skillicons.dev/icons?i=java,maven,html,css,git,github)
+![Skills](https://skillicons.dev/icons?i=html,css,git,github)
 <img src="https://cdn.simpleicons.org/mariadb" height="50">
+
+### Currently Learning
+![Currently_learning](https://skillicons.dev/icons?i=java,maven,vercel,supabase)
 <img src="https://assets.papermc.io/brand/papermc_logo.min.svg" height="50">
 <img src="https://static.spigotmc.org/img/spigot.png" height="50">
 
-### Currently Learning
-![Currently_learning](https://skillicons.dev/icons?i=js,vercel,supabase)
-<img src="https://docs.fabricmc.net/logo.png" height="50">
-<img src="https://cdn.simpleicons.org/opencode" height="50">
-
 ### Future Goals
-![Future_Goals](https://skillicons.dev/icons?i=rust,ts,mongodb,tauri,gradle,docker)
+![Future_Goals](https://skillicons.dev/icons?i=rust,ts,mongodb,gradle,docker)
+<img src="https://cdn.simpleicons.org/claudecode" height="50">
+<img src="https://docs.fabricmc.net/logo.png" height="50">
 <img src="https://docs.neoforged.net/img/logo.svg" height="50">
 
 ## Software
